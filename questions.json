@@ -1,0 +1,491 @@
+{
+  "heading": "Assessment",
+  "topics": [
+    {
+        "heading": "Integers",
+        "questions": [
+  
+
+  {
+    "questionNo": 1,
+    "question": "−6 − (−9) <br>Is the answer:",
+    "options": [
+      { "text": "Positive" },
+      { "text": "Negative" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of the following has the greatest absolute value?",
+    "options": [
+      { "text": "84" },
+      { "text": "−92" },
+      { "text": "−88" },
+      { "text": "90" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Aarav added –12 to 15.<br>Riya subtracted –12 from 15.<br>Whose result is larger?",
+    "options": [
+      { "text": "Aarav" },
+      { "text": "Riya" },
+      { "text": "Both have the same answer" },
+      { "text": "Cannot be compared" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Which of the following shows the greatest increase in temperature?",
+    "options": [
+      { "text": "5°C to 18°C" },
+      { "text": "–10°C to –2°C" },
+      { "text": "–20°C to 5°C" },
+      { "text": "12°C to 20°C" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Which number makes the statement true?<br>______ ÷ (−4) = −7",
+    "input": [""],
+    "answer": ["28"]
+  }
+
+]
+
+                 
+      },
+      {
+        "heading": "Number Theory",
+        "questions": [
+  
+  {
+    "questionNo": 6,
+    "question": "63,216 can be divided into groups of 12.<br>True or False",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "578 is divisible by 7.<br>True or False",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which of the following pairs of numbers is coprime?",
+    "options": [
+      { "text": "21 and 35" },
+      { "text": "16 and 27" },
+      { "text": "18 and 24" },
+      { "text": "20 and 30" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Which of the following is a pair of twin primes?",
+    "options": [
+      { "text": "15, 17" },
+      { "text": "17, 19" },
+      { "text": "21, 23" },
+      { "text": "All of them" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Given prime factorization:<br>180 = 2² × 3² × 5<br><br>Statement: The above is the correct prime factorization of 180.<br>True or False",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  }
+
+]
+
+             
+      },
+      {
+        "heading": "HCF & LCM",
+        "questions": [
+{
+  "questionNo": 11,
+  "type": "tree",
+  "question": "Complete the factor tree and hence find the GCF.",
+  "trees": [
+    {
+      "tree": {
+        "value": "_",
+        "answer": "81",
+        "children": [
+          {
+            "value": "9",
+            "children": [
+              { "value": "_", "answer": "3", "children": [] },
+              { "value": "_", "answer": "3", "children": [] }
+            ]
+          },
+          {
+            "value": "_",
+            "answer": "9",
+            "children": [
+              { "value": "3", "children": [] },
+              { "value": "3", "children": [] }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tree": {
+        "value": "54",
+        "children": [
+          {
+            "value": "6",
+            "children": [
+              { "value": "_", "answer": "2", "children": [] },
+              { "value": "3", "children": [] }
+            ]
+          },
+          {
+            "value": "_",
+            "answer": "9",
+            "children": [
+              { "value": "3", "children": [] },
+              { "value": "_", "answer": "3", "children": [] }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "hcf": {
+    "question2": "GCFof 81 and 54 is ___.",
+    "answer": "27"
+  },
+  "answer": ["81", "9", "3", "3", "2", "9", "3", "27"]
+},
+
+{
+   "questionNo": 12,
+  "type": "lcm-division",
+  "question": "Write the missing values in the given ladder and find the HCF of numbers given.",
+  "numbers": [81, 108, 135],
+  "steps": [
+    {
+      "divisor": 3,
+      "values": ["_", 108, "_"]
+    },
+    {
+      "divisor": "_",
+      "values": [27, 36, 45]
+    },
+    {
+      "divisor": "_",
+      "values": ["_", 12, "_"]
+    },
+    {
+      "divisor": null,
+      "values": [3, 4, 5]
+    }
+  ],
+  "lcm": true,
+  "answer": ["81", "135", "3", "3", "9", "15", "27"]
+},
+
+          {
+  "questionNo": 13,
+  "type": "long-division",
+  "question": "Write the missing numbers in the given long division method and hence find the HCF.",
+  "steps": [
+    {
+      "divisor": "_",
+      "dividend": 170,
+      "quotient": "1",
+      "subtract": "136",
+      "remainder": "_"
+    },
+    {
+      "dividend": 136,
+      "quotient": "_",
+      "subtract": "136",
+      "remainder": "0"
+    }
+  ],
+ "answer": ["136", "34", "4", "34"],
+  "hcf": "34"
+},
+
+{
+  "questionNo": 14,
+  "type": "lcm-division",
+  "question": "Fill in the missing numbers and hence find the LCM of the given numbers.",
+  "numbers": [36, 42],
+  "steps": [
+    { "divisor": 2, "values": [36, 42] },
+    { "divisor": "_", "values": ["_", "_"] },
+    { "divisor": null, "values": ["_", "_"] }
+  ],
+  "lcm": true,
+  "resultLabel": "LCM of 36 and 42",
+  "answer": ["3", "18", "21", "6", "7", "252"]
+},
+{
+  "questionNo": 15,
+  "question": "If the product of two numbers is 360 and their LCM is 60,<br>then their HCF is:",
+  "options": [
+    { "text": "4" },
+    { "text": "5" },
+    { "text": "6" },
+    { "text": "8" }
+  ],
+  "answer": 2
+}
+]
+
+           
+      },
+      {
+        "heading": "HCF & LCM Applications",
+        "questions": [
+  
+  {
+    "questionNo": 16,
+    "question": "Seats are numbered from 40 to 100.<br>Three students must decorate:<br>One decorates every seat<br>One decorates multiples of 4<br>One decorates multiples of 6<br>Which seats will all three decorate together?<br>Answer: ______, ______, ______, ______, ______",
+    "input": ["","","","",""],
+    "answer": ["48","60","72","84","96"]
+  },
+  {
+    "questionNo": 17,
+    "question": "A toy shop wants to prepare identical gift packs using 120 stickers, 90 pencils, and 60 crayons.<br>What is the maximum number of packs that can be made, and what will each pack contain?<br>Answer:<br>______ packs, each with ______ stickers, ______ pencils, ______ crayons",
+    "input": ["","","",""],
+    "answer": ["30","4","3","2"]
+  },
+  {
+    "questionNo": 18,
+    "question": "A box of 4 chocolates costs $8<br>Each tray holds 6 chocolates and costs $5. Emma bought enough boxes and trays to have between 20 and 35 chocolates, filling every tray exactly.<br>How much did Emma spend?<br>Answer: $______",
+    "input": [""],
+    "answer": ["68"]
+  },
+  {
+    "questionNo": 19,
+    "question": "A number leaves remainders 1, 3, and 5 when divided by 4, 6, and 8 respectively.<br>Find the least such number.",
+    "options": [
+      { "text": "21" },
+      { "text": "22" },
+      { "text": "23" },
+      { "text": "24" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "A number divides 140 and 200 leaving remainders 5 and 5 respectively.<br>What is the greatest possible divisor?",
+    "options": [
+      { "text": "35" },
+      { "text": "25" },
+      { "text": "15" },
+      { "text": "45" }
+    ],
+    "answer": 2
+  }
+
+]
+
+                 
+      },
+      {
+        "heading": "Rational Numbers",
+        "questions": [
+  
+  {
+  "questionNo": 21,
+  "question": [
+    "State the missing numbers<br>",
+    { "fraction": { "numerator": "2", "denominator": "7" } },
+    " = ",
+    { "fraction": { "numerator": "______", "denominator": "21" } },
+    " = ",
+    { "fraction": { "numerator": "4", "denominator": "______" } }
+  ],
+  "input": ["", ""],
+  "answer": ["6", "14"]
+},
+  {
+    "questionNo": 22,
+    "question": [
+      "Which of the following is between ",
+      { "fraction": { "numerator": "-5", "denominator": "6" } },
+      " and ",
+      { "fraction": { "numerator": "-1", "denominator": "6" } },
+      "?"
+    ],
+    "options": [
+      { "fraction": { "numerator": "-7", "denominator": "6" } },
+      { "fraction": { "numerator": "-1", "denominator": "2" } },
+      { "fraction": { "numerator": "1", "denominator": "3" } },
+      { "fraction": { "numerator": "-4", "denominator": "3" } }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "Write first four rational numbers between ",
+      { "fraction": { "numerator": "3", "denominator": "8" } },
+      " and ",
+      { "fraction": { "numerator": "5", "denominator": "8" } },
+      " with denominator 32.<br>",
+      { "fraction": { "numerator": "______", "denominator": "______" } },
+      ", ",
+      { "fraction": { "numerator": "______", "denominator": "______" } },
+      ", ",
+      { "fraction": { "numerator": "______", "denominator": "______" } },
+      ", ",
+      { "fraction": { "numerator": "______", "denominator": "______" } }
+    ],
+    "input": ["","","","","","","",""],
+    "unorderedFractions": true,
+    "answer": ["13","32","14","32","15","32","16","32"]
+  },
+  {
+    "questionNo": 24,
+    "question": [
+      "How many positive integers between 0 and 12 make the statement true?<br>",
+      { "fraction": { "numerator": "5", "denominator": "n" } },
+      " > ",
+      { "fraction": { "numerator": "5", "denominator": "8" } }
+    ],
+    "options": [
+      { "text": "5" },
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "8" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": [
+      "Find the multiplicative inverse of ",
+      { "fraction": { "whole": "-3","numerator": "1", "denominator": "4" } },
+      "."
+    ],
+    "options": [
+      { "fraction": { "numerator": "-13", "denominator": "4" } },
+      { "fraction": { "numerator": "-4", "denominator": "13" } },
+      { "fraction": { "numerator": "4", "denominator": "13" } },
+      { "fraction": { "numerator": "13", "denominator": "4" } }
+    ],
+    "answer": 1
+  }
+
+]
+              
+      },
+      {
+        "heading": "Operations With Rationals",
+        "questions": [
+ {
+  "questionNo": 26,
+  "question": [
+    "Complete the following addition.<br>",
+    { "fraction": { "whole": "3","numerator": "1", "denominator": "4" } },
+    " + ",
+    { "fraction": { "numerator": "5", "denominator": "8" } },
+    "<br> = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } },
+    " + ",
+    { "fraction": { "numerator": "______", "denominator": "8" } },
+    " = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } },
+    " + ",
+    { "fraction": { "numerator": "______", "denominator": "8" } },
+    "<br> = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } }
+  ],
+  "input": ["", "", "", "", "", "", "", ""],
+  "answer": ["13", "4", "5", "26", "8", "5", "31","8"]
+},
+{
+  "questionNo": 27,
+  "question": [
+    "Find the difference when ",
+    { "fraction": { "numerator": "-2", "denominator": "5" } },
+    " is subtracted from ",
+    { "fraction": { "numerator": "-3", "denominator": "4" } },
+    "."
+  ],
+  "options": [
+    { "fraction": { "numerator": "-7", "denominator": "20" } },
+    { "fraction": { "numerator": "7", "denominator": "20" } },
+    { "fraction": { "numerator": "-1", "denominator": "20" } },
+    { "fraction": { "numerator": "1", "denominator": "20" } }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 28,
+  "question": [
+    "Adding ",
+    { "fraction": { "numerator": "-5", "denominator": "12" } },
+    " is equivalent to subtracting ",
+    { "fraction": { "numerator": "5", "denominator": "12" } },
+    ".<br>True or False"
+  ],
+  "options": [
+    { "text": "True" },
+    { "text": "False" }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 29,
+  "question":[ "The number line shows an unknown number, p.<br><img width = '35%'  src = './assests/images/question/1.png' ><br>Is ",{ "fraction": { "numerator": "4", "denominator": "p" } }," positive or negative?"],
+  "options": [
+    { "text": "positive" },
+    { "text": "negative" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 30,
+  "question": [
+    "Complete the following division.<br>",
+  
+    { "fraction": { "whole": "2","numerator": "1", "denominator": "2" } },
+    " ÷ ",
+    { "fraction": { "numerator": "1", "denominator": "5" } },
+    "<br> = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } },
+    " ÷ ",
+    { "fraction": { "numerator": "______", "denominator": "______" } },
+    " = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } },
+    " × ",
+    { "fraction": { "numerator": "______", "denominator": "______" } },
+    "<br> = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } }
+  ],
+  "input": ["", "", "", "", "", "", "", "", "", ""],
+  "answer": ["5", "2", "1", "5", "5", "2", "5", "1", "25", "2"]
+}
+
+]
+
+                 
+      }
+  ]
+}
